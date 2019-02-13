@@ -7,4 +7,4 @@ It has three parts.
 - codegen
 - banyan
 
-![microservice-accelerator-structure](https://github.dxc.com/zcao2/microservice_doc/blob/master/src/microservice-accelerator-structure.png)
+![microservice-accelerator-structure](https://github.com/cao5zy/microservice_doc/blob/master/src/microservice-accelerator-structure.png)
